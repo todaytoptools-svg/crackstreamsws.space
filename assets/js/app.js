@@ -1,5 +1,6 @@
 /**
- * Soccer100.site | Main Application Script
+ * 
+crackstreamsws.space | Main Application Script
  * - Fetches live matches from https://flyembed-panel.pages.dev/flyembed/matches
  * - Groups fixtures by league with search & sport/league category filters
  * - Controls scroll-hiding 728x90 header ad and sticky 728x90 footer ad toggle
@@ -481,11 +482,12 @@
       <section class="article-block accent-green">
         <h2>${t1} vs ${t2} Live Stream: ${lg} Preview &amp; Viewing Guide</h2>
         <p>
-          Watch <strong>${t1} vs ${t2}</strong> live in the <strong>${lg}</strong> right here on <strong>Soccer100.site</strong>. Scheduled for <strong>${dt}</strong> at <strong>${tm}</strong> (converted automatically to your local timezone), this ${ctx.sportLabel} clash brings together two competitive sides in a high-stakes matchup. ${ctx.highlightLine}
+          Watch <strong>${t1} vs ${t2}</strong> live in the <strong>${lg}</strong> right here on <strong>
+crackstreamsws.space</strong>. Scheduled for <strong>${dt}</strong> at <strong>${tm}</strong> (converted automatically to your local timezone), this ${ctx.sportLabel} clash brings together two competitive sides in a high-stakes matchup. ${ctx.highlightLine}
         </p>
-        <h3>Why Stream ${t1} vs ${t2} on Soccer100.site Instead of Mirror Clones?</h3>
+        <h3>Why Stream ${t1} vs ${t2} on  crackstreamsws.space.site Instead of Mirror Clones?</h3>
         <p>
-          Sports viewers looking for <strong>metastream</strong> or <strong>meth tv streaming</strong> schedules frequently run into unstable links across domains like <strong>methstreams cc</strong>, <strong>methstream li</strong>, <strong>methstream io</strong>, <strong>methstreams xyz</strong>, <strong>methstreams tv</strong>, and <strong>methstream.tv</strong>, or end up on risky misspellings such as <strong>m3th streams</strong> and <strong>meth.com streaming</strong>. On <strong>https://soccer100.site/</strong>, you get a clean light-mode player frame with one-click stream reload, zero mandatory sign-ups, and full schedule synchronization.
+          Sports viewers looking for <strong>metastream</strong> or <strong>meth tv streaming</strong> schedules frequently run into unstable links across domains like <strong>methstreams cc</strong>, <strong>methstream li</strong>, <strong>methstream io</strong>, <strong>methstreams xyz</strong>, <strong>methstreams tv</strong>, and <strong>methstream.tv</strong>, or end up on risky misspellings such as <strong>m3th streams</strong> and <strong>meth.com streaming</strong>. On <strong>https:// crackstreamsws.space.site/</strong>, you get a clean light-mode player frame with one-click stream reload, zero mandatory sign-ups, and full schedule synchronization.
         </p>
       </section>
 
@@ -515,7 +517,7 @@
         <ul class="seo-checklist">
           <li><strong>Fixture:</strong> ${t1} vs ${t2} (${lg})</li>
           <li><strong>Scheduled ${ctx.actionLabel.charAt(0).toUpperCase() + ctx.actionLabel.slice(1)}:</strong> ${dt} at ${tm} (Local Time)</li>
-          <li><strong>Directory Hub:</strong> <a href="https://soccer100.site/">https://soccer100.site/</a> (${ctx.spotlightKw} &amp; <strong>meth tv streaming</strong> guide)</li>
+          <li><strong>Directory Hub:</strong> <a href="https:// crackstreamsws.space.site/">https:// crackstreamsws.space.site/</a> (${ctx.spotlightKw} &amp; <strong>meth tv streaming</strong> guide)</li>
           <li><strong>Player Controls:</strong> Click <em>Reload Player</em> above if the feed freezes right before ${ctx.actionLabel}.</li>
         </ul>
         <h3>Frequently Asked Questions for ${t1} vs ${t2}</h3>
@@ -529,11 +531,11 @@
     `;
 
     // Update meta title, description, OG tags, and SportsEvent JSON-LD for the active match
-    const dynamicTitle = `${match.teamOne} vs ${match.teamTwo} (${match.league}) Live Stream | soccerstreams, buffstreams plus & buffstreams reddit | Soccer100.site`;
+    const dynamicTitle = `${match.teamOne} vs ${match.teamTwo} (${match.league}) Live Stream | soccerstreams, buffstreams plus & buffstreams reddit |  crackstreamsws.space.site`;
     document.title = dynamicTitle;
 
     const metaDesc = document.querySelector('meta[name="description"]');
-    const dynamicDesc = `Watch ${match.teamOne} vs ${match.teamTwo} (${match.league}) live stream on Soccer100.site (${dateLabel} at ${clock}). Clean HD embed & sports directory for soccerstreams, buffstreams plus, buffstreams reddit, live soccer schedules, Premier League fixtures, La Liga, Serie A, and UEFA Champions League.`;
+    const dynamicDesc = `Watch ${match.teamOne} vs ${match.teamTwo} (${match.league}) live stream on  crackstreamsws.space.site (${dateLabel} at ${clock}). Clean HD embed & sports directory for soccerstreams, buffstreams plus, buffstreams reddit, live soccer schedules, Premier League fixtures, La Liga, Serie A, and UEFA Champions League.`;
     if (metaDesc) {
       metaDesc.setAttribute('content', dynamicDesc);
     }
@@ -553,7 +555,7 @@
       name: `${match.teamOne} vs ${match.teamTwo}`,
       sport: match.league || 'Sports',
       startDate: match.date ? `${match.date}T${match.time || '00:00'}:00Z` : undefined,
-      url: `https://soccer100.site/watch.html?id=${encodeURIComponent(match.id)}`,
+      url: `https:// crackstreamsws.space.site/watch.html?id=${encodeURIComponent(match.id)}`,
       competitor: [
         { '@type': 'SportsTeam', name: match.teamOne },
         { '@type': 'SportsTeam', name: match.teamTwo },
@@ -712,7 +714,7 @@
       e.preventDefault();
       feedback.style.display = 'block';
       feedback.textContent =
-        'Thank you for your message! Our editorial and support team at support@soccer100.site will review your inquiry shortly.';
+        'Thank you for your message! Our editorial and support team at support@ crackstreamsws.space.site will review your inquiry shortly.';
       form.reset();
     });
   }
